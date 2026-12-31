@@ -34,10 +34,11 @@ corresponding contact matrices. Must be same length as cont_list. Required.}
 The default setting is 1.}
 
 \item{qual_filter}{Option to turn on quality filtering which removes TADs
-with negative silhouette scores (poorly organized TADs). Default is FALSE.}
+with silhouette scores of .15 or less (poorly organized TADs). Not applied
+when z_clust is TRUE. Default is FALSE.}
 
 \item{z_clust}{Option to filter sub-TADs based on the z-score of
-their eigenvector gaps. Default is TRUE.}
+their eigenvector gaps. Default is FALSE.}
 
 \item{eigenvalues}{The number of eigenvectors to be calculated.
 The default and suggested setting is 2.}
@@ -46,7 +47,8 @@ The default and suggested setting is 2.}
 
 \item{window_size}{The size of the sliding window for calculating TADs.
 Smaller window sizes correspond to less noise from long-range contacts
-but limit the possible size of TADs}
+but limit the possible size of TADs. Default is 25 bins. The maximum TAD size
+of 2Mb corresponds to 2000000/resolution bins.}
 
 \item{resolution}{The resolution of the contact matrix. If none selected,
 the resolution is estimated by taking the most common distance between bins.

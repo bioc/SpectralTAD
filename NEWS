@@ -1,3 +1,15 @@
+Changes in version 1.30.1 (2026-12-30)
++ Select the largest eigenvalues instead of the largest in magnitude, as before the removal of PRIMME
++ Fix "'x' must be an array of at least two dimensions" when one TAD, or TADs of the same size, are separable
++ Fix bins being skipped when the last TAD in a window has unmapped regions
++ 'SpectralTAD_Par' uses 'gap_threshold' and 'resolution', which were ignored
++ Fix 'qual_filter = TRUE' for matrices with bin names in scientific notation
++ Accept tibbles, n x n data frames and sparse matrices from the Matrix package
++ Give informative errors for invalid 'levels' and missing bin names
++ Assign a color to TADs at any level in bedpe output
++ Restore the user's 'scipen' option
++ Correct the documentation of 'qual_filter', 'z_clust' and 'window_size', add tests
+
 Changes in version 1.29.2 (2026-07-19)
 + Remove unavailable PRIMME dependency
 
